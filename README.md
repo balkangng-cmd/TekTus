@@ -6,7 +6,7 @@
 
 ## İndir
 
-**[⬇ TekTuş'u indir](../../releases/latest/download/TekTus.zip)** (Windows 10 ve 11)
+**[⬇ TekTuş'u indir](https://github.com/balkangng-cmd/TekTus/raw/main/TekTus.zip)** (Windows 10 ve 11)
 
 1. Zip'i aç, **TekTus-Kurulum**'a çift tıkla.
 2. Mavi uyarı çıkarsa: **Ek bilgi > Yine de çalıştır**.
