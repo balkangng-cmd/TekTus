@@ -34,9 +34,31 @@ Süresi dolmaz. Saat, işlemci ve bellek göstergesiyle birlikte **6 tuş** aç�
 
 <img src="gorseller/telefon.png" alt="Telefonda TekTuş" width="300">
 
+## Plus ile açılanlar
+
+Pro'daki her şey, ayrıca:
+
+- **Ekran düzeni:** açık pencerelerinin yerini kaydet, tek tuşla hepsi yerine dönsün
+- **Şimdi çalıyor:** şarkının adı, kapağı ve müzik tuşları
+- **Ses çıkışı:** kulaklık ile hoparlör arasında tek dokunuşla geçiş
+- **Konuşunca müziği kıs:** sen konuşurken müzik kısılır, susunca geri açılır
+- **Dokunmatik fare:** telefonundan fareyi kullan
+- **Dosya gönder:** telefondaki fotoğraf ve dosyaları bilgisayara yolla
+- **Güç tuşları:** kapat, yeniden başlat, uyku, ekranları aç ve kapat
+- **Kendiliğinden sayfa değişimi:** oyunu veya OBS'i açınca ilgili sayfa öne gelir
+- **Işık stüdyosu:** Philips Hue için renk paleti, beyaz tonları ve ışık seviyesi
+
+![Kumanda sayfası](gorseller/kumanda.png)
+
+<img src="gorseller/fare.png" alt="Telefonda dokunmatik fare" width="300">
+
+## Güncelleme
+
+1.1 ve sonrası yeni sürümü kendi içinden kurar, dosyayı yeniden indirmen gerekmez. 1.0 kullanıyorsan bir kez yukarıdaki dosyayı indirip kur; tuşların ve anahtarın yerinde kalır.
+
 ## Etkinleştirme anahtarı
 
-Anahtarı **İtemSatış** mağazamızdan alırsın. Programda kilitli bir tuşa bas, anahtarı yaz, **Etkinleştir**'e dokun. 1 anahtar 1 bilgisayarda çalışır, bağlayacağın telefon ve tablet sayısı sınırsızdır. Tek ödemedir, süresi dolmaz.
+Anahtarı **İtemSatış** mağazamızdan alırsın: Pro, Plus veya Pro'dan Plus'a yükseltme. Programda kilitli bir tuşa bas, anahtarı yaz, **Etkinleştir**'e dokun. 1 anahtar 1 bilgisayarda çalışır, bağlayacağın telefon ve tablet sayısı sınırsızdır. Tek ödemedir, süresi dolmaz.
 
 ## Gizlilik
 
