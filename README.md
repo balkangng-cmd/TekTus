@@ -52,6 +52,12 @@ Pro'daki her şey, ayrıca:
 
 <img src="gorseller/fare.png" alt="Telefonda dokunmatik fare" width="300">
 
+## ARN Asistan ile birlikte
+
+Aynı bilgisayarda ARN Asistan da varsa, TekTuş Pro veya Plus anahtarını asistanın **Cihazlar** bölümüne yaz. TekTuş açılır ve asistanın, ona verdiğin adla ana sayfaya gelir. Telefonundan dokununca QR okutmadan açılır. Zorunlu değildir; TekTuş tek başına da çalışır.
+
+![Ana sayfada asistan](gorseller/asistan.png)
+
 ## Güncelleme
 
 1.1 ve sonrası yeni sürümü kendi içinden kurar, dosyayı yeniden indirmen gerekmez. 1.0 kullanıyorsan bir kez yukarıdaki dosyayı indirip kur; tuşların ve anahtarın yerinde kalır.
