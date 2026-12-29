@@ -1,6 +1,6 @@
 {
- "v": "1.2",
- "sha": "afaa7e55f9c28fac88e4fec367f26a6f23f622ec8a047626760383ead8ff2930",
- "not": "ARN Asistan bağlantısı: TekTuş anahtarını asistanındaki Cihazlar bölümüne yaz, asistanın kendi adıyla ana sayfaya gelsin. QR okutmadan açılır.",
- "imza": "63xmtycVPaNPMyG/RDsPtcF7dL+izXy/8VnNYZ56/l9sFtSD0PaI2R6Lmx7XetwFee/qQp/ExU5iWsdLQe9sDQ=="
+ "v": "1.3",
+ "sha": "efbaf7b4d178949ac8be4ac8a083eadbfad97d36a6aeb7a7b89b075259117863",
+ "not": "ARN Asistan bağlantısı: TekTuş anahtarını asistanındaki Cihazlar bölümüne yaz, asistanın kendi adıyla TekTuş'a gelsin. QR okutmadan açılır.",
+ "imza": "MX4WYPfxzQORQTh7psAu/r0xdMa5yyr1w57ekTIdYZvmorM982npFMO75l3vA78EeND4zLC5JFrbeXLEekoZDw=="
 }
