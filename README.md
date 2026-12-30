@@ -33,6 +33,7 @@ Süresi dolmaz. Saat, işlemci ve bellek göstergesiyle birlikte **6 tuş** aç�
 ![Ses mikseri](gorseller/mikser.png)
 
 <img src="gorseller/telefon.png" alt="Telefonda TekTuş" width="300">
+- **Sunum sayfası:** slaytları telefondan değiştir, ekranı karart, süreni takip et
 
 ## Plus ile açılanlar
 
